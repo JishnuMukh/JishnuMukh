@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="Jishnu Mukherjee — Enterprise AI student at NJIT">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="55%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="55%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#4f46e5"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#94a3b8" stroke-width="0.6" stroke-opacity="0.28"/>
+    </pattern>
+    <radialGradient id="glow" cx="85%" cy="30%" r="48%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#f8fafc" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="240" rx="14" fill="url(#bg)"/>
+  <rect width="1200" height="240" rx="14" fill="url(#grid)"/>
+  <rect width="1200" height="240" rx="14" fill="url(#glow)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="238.5" rx="13.5" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Minimal geometric node graphic on right -->
+  <g transform="translate(880, 42)" fill="none" stroke="#2563eb" stroke-opacity="0.38" stroke-width="1.4">
+    <path d="M 40 120 L 110 40 L 200 68 L 250 18"/>
+    <path d="M 110 40 L 145 128 L 238 112 L 250 18"/>
+    <path d="M 40 120 L 145 128"/>
+    <path d="M 200 68 L 238 112"/>
+    <circle cx="40" cy="120" r="5" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+    <circle cx="110" cy="40" r="6" fill="#0284c7" stroke="#ffffff" stroke-width="1.5"/>
+    <circle cx="200" cy="68" r="5" fill="#ffffff" stroke="#4f46e5" stroke-width="2"/>
+    <circle cx="145" cy="128" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+    <circle cx="238" cy="112" r="5" fill="#ffffff" stroke="#0284c7" stroke-width="2"/>
+    <circle cx="250" cy="18" r="6" fill="#4f46e5" stroke="#ffffff" stroke-width="1.5"/>
+  </g>
+
+  <!-- Left accent bar -->
+  <rect x="56" y="56" width="4" height="128" rx="2" fill="url(#accent)"/>
+
+  <!-- Typography -->
+  <text x="82" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-0.8" fill="#0f172a">Jishnu Mukherjee</text>
+  <text x="82" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#1d4ed8">Enterprise AI Student at NJIT  ·  Data, Computer Vision &amp; Web Automation</text>
+  <text x="82" y="176" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" fill="#475569">Newark, NJ  ·  B.S. Enterprise AI (Expected 2030)  ·  Seeking AI Automation Internships</text>
+</svg>
