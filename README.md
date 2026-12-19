@@ -5,7 +5,7 @@
 </picture>
 
 <p align="center">
-  <a href="https://jishnumukh.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Live%20Site-0f172a?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio"></a>
+  <a href="https://jishnumukh.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Live%20Site-0f172a?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
   <a href="https://jishnumukh.github.io/portfolio/resume/"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-Web%20Version-2563eb?style=flat-square&logo=readthedocs&logoColor=white" alt="Résumé"></a>
   <a href="https://www.linkedin.com/in/jishnumukh/"><img src="https://img.shields.io/badge/LinkedIn-jishnumukh-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:jishnu.mukherjee164@gmail.com"><img src="https://img.shields.io/badge/Email-jishnu.mukherjee164%40gmail.com-334155?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
@@ -21,13 +21,25 @@ Currently seeking an **AI automation internship** where I can build practical to
 
 ### Featured Projects
 
-| Project | Stack | Highlights | Links |
-| :--- | :--- | :--- | :--- |
-| **[Pathwise](https://github.com/JishnuMukh/pathwise)**<br><sub>Healthcare Triage & Cost Finder</sub> | JavaScript · Python · HTML/CSS · OpenStreetMap · Playwright | Interactive anatomical body figure, symptom ranking with emergency alerts, itemized self-pay & insurance cost estimates, and nearby care finder via Nominatim & Overpass. Automated CI runs HTML/CSS/JS lint, Playwright E2E, `axe-core` accessibility scans, and post-deploy live checks. | [Live Site](https://jishnumukh.github.io/pathwise/)<br>[![Checks](https://github.com/JishnuMukh/pathwise/actions/workflows/checks.yml/badge.svg)](https://github.com/JishnuMukh/pathwise/actions/workflows/checks.yml) |
-| **[Hand Gesture Controller](https://github.com/JishnuMukh/hand-gesture-controller)**<br><sub>macOS Computer Vision Utility</sub> | Python · OpenCV · MediaPipe · CoreAudio · pytest | Controls macOS volume (relative pinch), mute/unmute, and Spotify/Apple Music playback via built-in webcam. Modular architecture with smoothing, continuity-camera avoidance, and automated unit tests using synthetic hand fixtures. | [Source](https://github.com/JishnuMukh/hand-gesture-controller) |
-| **[Career Portfolio](https://github.com/JishnuMukh/portfolio)**<br><sub>Static Next.js & A/B Layouts</sub> | Next.js · TypeScript · Playwright · GitHub Pages | Career portfolio and web résumé comparing two layouts (projects-first vs. about-first) driven by one shared content module, verified with automated browser & accessibility checks on every push. | [Live Site](https://jishnumukh.github.io/portfolio/)<br>[![Check and publish](https://github.com/JishnuMukh/portfolio/actions/workflows/pages.yml/badge.svg)](https://github.com/JishnuMukh/portfolio/actions/workflows/pages.yml) |
-| **[Staple Cut Brand Studio](https://github.com/JishnuMukh/IS117-brand-studio)**<br><sub>Concept Storefront & Style Guide</sub> | HTML · CSS · JavaScript · Playwright | Minimalist storefront with custom interlocking SVG logo, live brand style guide, client-side demo bag & order history, peer-reviewed UX fixes, and CI linting/testing. | [Live Site](https://jishnumukh.github.io/IS117-brand-studio/)<br>[![Check and publish](https://github.com/JishnuMukh/IS117-brand-studio/actions/workflows/check-and-publish.yml/badge.svg)](https://github.com/JishnuMukh/IS117-brand-studio/actions/workflows/check-and-publish.yml) |
-| **[Peer Tutoring Booking Demo](https://github.com/JishnuMukh/IS117-group-business)**<br><sub>Two-Person A/B Experiment</sub> | JavaScript · HTML · CSS · Playwright | Compares browse-first vs. match-first tutoring booking flows with shared booking logic, `localStorage` persistence, usability-test iteration, and automated checks (built with [@rajveer-r-sharma](https://github.com/rajveer-r-sharma)). | [Live Site](https://jishnumukh.github.io/IS117-group-business/)<br>[![Check and publish](https://github.com/JishnuMukh/IS117-group-business/actions/workflows/check-and-publish.yml/badge.svg)](https://github.com/JishnuMukh/IS117-group-business/actions/workflows/check-and-publish.yml) |
+#### [Pathwise](https://github.com/JishnuMukh/pathwise) &nbsp;·&nbsp; [Live Site](https://jishnumukh.github.io/pathwise/) &nbsp; [![Checks](https://github.com/JishnuMukh/pathwise/actions/workflows/checks.yml/badge.svg)](https://github.com/JishnuMukh/pathwise/actions/workflows/checks.yml)
+*Healthcare Triage, Cost Estimator & Nearby Care Finder* — `JavaScript` `Python` `HTML/CSS` `OpenStreetMap` `Playwright`  
+Interactive anatomical body figure, symptom ranking with emergency warning alerts, itemized self-pay & insurance cost estimates with cited sources, and nearby care listings via Nominatim & Overpass. Automated CI runs HTML/CSS/JS lint, Playwright E2E, `axe-core` accessibility scans, and post-deploy live-site checks.
+
+#### [Hand Gesture Controller](https://github.com/JishnuMukh/hand-gesture-controller)
+*macOS Computer Vision Utility* — `Python` `OpenCV` `MediaPipe` `CoreAudio` `pytest`  
+Controls macOS volume (relative pinch), mute/unmute, and Spotify/Apple Music playback via built-in webcam. Modular package architecture with gesture smoothing, Continuity Camera avoidance, and automated unit tests using synthetic hand fixtures.
+
+#### [Career Portfolio](https://github.com/JishnuMukh/portfolio) &nbsp;·&nbsp; [Live Site](https://jishnumukh.github.io/portfolio/) &nbsp; [![Check and publish](https://github.com/JishnuMukh/portfolio/actions/workflows/pages.yml/badge.svg)](https://github.com/JishnuMukh/portfolio/actions/workflows/pages.yml)
+*Static Next.js Portfolio & Web Résumé* — `Next.js` `TypeScript` `Playwright` `GitHub Pages`  
+Compares two A/B layouts (projects-first vs. about-first) driven by a single shared content module, verified with automated browser and accessibility checks on every push.
+
+#### [Staple Cut Brand Studio](https://github.com/JishnuMukh/IS117-brand-studio) &nbsp;·&nbsp; [Live Site](https://jishnumukh.github.io/IS117-brand-studio/) &nbsp; [![Check and publish](https://github.com/JishnuMukh/IS117-brand-studio/actions/workflows/check-and-publish.yml/badge.svg)](https://github.com/JishnuMukh/IS117-brand-studio/actions/workflows/check-and-publish.yml)
+*Concept Storefront & Live Style Guide* — `HTML` `CSS` `JavaScript` `Playwright`  
+Minimalist storefront with a custom interlocking SVG logo, live brand style guide, client-side demo bag and order history, peer-reviewed UX fixes, and CI linting/testing.
+
+#### [Peer Tutoring Booking Demo](https://github.com/JishnuMukh/IS117-group-business) &nbsp;·&nbsp; [Live Site](https://jishnumukh.github.io/IS117-group-business/) &nbsp; [![Check and publish](https://github.com/JishnuMukh/IS117-group-business/actions/workflows/check-and-publish.yml/badge.svg)](https://github.com/JishnuMukh/IS117-group-business/actions/workflows/check-and-publish.yml)
+*Two-Person A/B Experiment* — `JavaScript` `HTML` `CSS` `Playwright`  
+Compares browse-first vs. match-first tutoring booking flows with shared booking logic, `localStorage` persistence, usability-test iteration, and automated checks (built with [@rajveer-r-sharma](https://github.com/rajveer-r-sharma)).
 
 ---
 
